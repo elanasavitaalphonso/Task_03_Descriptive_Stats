@@ -1,0 +1,11 @@
+data/*.csv
+data/*.xlsx
+data/*.pdf
+
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+.DS_Store
+.vscode/
